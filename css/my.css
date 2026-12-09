@@ -105,3 +105,13 @@ tr:hover td{
 background: #f5f1e9;
 font-weight: bold;
 }
+
+@media (max-width: 576px) {
+    .nav-tabs {
+        flex-direction: column;
+    }
+
+    .nav-link {
+        text-align: center;
+    }
+}
