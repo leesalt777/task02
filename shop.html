@@ -14,12 +14,11 @@
     <div class="container">
         <header class="card card-header">
             <div class="card-body">
-               <h1 class="card-title text-center"><a href="https://harukimurakami.com/" target="_blank">Все о Харуки Мураками</a></h5>
+               <h1 class="display-5 text-center"><a href="https://harukimurakami.com/" target="_blank">Все о Харуки Мураками</a></h5>
         </header>
-
         <div class="card">
-            <nav class="card-body">
-                <ul class="nav nav-tabs">
+            <nav class="nav nav-pills">
+                <ul class="nav justify-content-center w-100">
                     <li class="nav-item"><a class="nav-link" href="./index.html">Главная</a></li>
                     <li class="nav-item"><a class="nav-link" href="./form.html">Отзывы</a></li>
                     <li class="nav-item"><a class="nav-link active" aria-current="page" href="./shop.html">Книги</a></li>
@@ -29,15 +28,17 @@
             </nav>
             <main class="card-body">
                 <h5 class="card-title text-center" id="top_of_page">Книги Харуки Мураками</h5>
-                <p class="card-text">Девять произведений для знакомства с творчеством писателя.</p>
-                <a class="card-link" href="#section_1">Каталог</a>
-                <a class="card-link" href="#section_2">Об изданиях</a>
+                <p class="lead text-center">Девять произведений для знакомства с творчеством писателя.</p>
+                <a class="card-link" href="#section_1"><mark>Каталог</mark></a>
+                <a class="card-link" href="#section_2"><mark>Об изданиях</mark></a>
                 <h6 class="card-subtitle" id="section_1">Избранные произведения</h6>
+                <input class="btn btn-outline-danger" type="button" id="booksort" value="Сортировать по цене">
+                <input class="btn btn-outline-danger" type="button" id="reset" value="Очистить сортировку">
                 <form action="https://www.google.com" id="UserEnter" name="UserEnter" target="_blank" >
                     <input name="q" type="hidden" value="search">
-                    <ul class="d-flex flex-row flex-wrap justify-content-around bg-light" id="node_for_insert">
+                    <ul class="bookcards d-flex flex-row flex-wrap justify-content-around" id="shopdata">
                     </ul>
-                    <input class="btn btn-primary" type="submit" value="В корзину">
+                    <input class="btn btn-outline-danger" type="submit" value="В корзину">
                 </form>
                 <a class="card-link" href="#top_of_page">К началу страницы</a>
                 <h6 class="card-subtitle" id="section_2">Об изданиях</h6>
